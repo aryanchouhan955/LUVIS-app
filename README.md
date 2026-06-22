@@ -1,9 +1,9 @@
 # Welcome LUVIS project
 
-## Build Phases (Adapted)
+## Build Phases
 
 ### Phase 1: Foundation & Auth
-- Enable Lovable Cloud (Supabase) for auth + database
+- Enable Supabase for auth + database
 - Create tables: `profiles`, `rooms`, `challenges`, `quiz_questions`, `quiz_scores`, `user_stats`
 - Build auth pages: Login, Signup with email/password
 - Protected route wrapper component
